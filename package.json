@@ -14,17 +14,17 @@
     "prepare": "panda codegen && node scripts/generate-fonts.ts && node scripts/generate-images.ts && vp config --no-agent"
   },
   "dependencies": {
-    "@fontsource/m-plus-rounded-1c": "^5.2.10",
-    "lucide-react": "^1.23.0",
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7",
+    "@fontsource/m-plus-rounded-1c": "^5.3.0",
+    "lucide-react": "^1.82.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "waku": "1.0.0-rc.5"
   },
   "devDependencies": {
     "@pandacss/dev": "^1.12.3",
     "@types/node": "^26.6.11",
-    "@types/react": "^19.2.17",
-    "@types/react-dom": "^19.2.3",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "@types/subset-font": "^2.3.0",
     "cf": "1.0.0-beta.26",
     "sharp": "^0.35.5",
@@ -33,6 +33,6 @@
     "typescript": "^7.0.2",
     "vite-plus": "^1.8.0",
     "vitest": "5.1.2",
-    "wrangler": "^4.158.0"
+    "wrangler": "^4.169.0"
   }
 }
