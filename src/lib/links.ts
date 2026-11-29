@@ -54,6 +54,10 @@ export const sections: readonly LinkSection[] = [
         label: { ja: "渋滞シミュレーション", en: "Traffic Jam Simulation" },
         url: "https://traffic-jam.bmth.dev/",
       },
+      {
+        label: { ja: "スタッキングシェルフ収納プランナー", en: "Stacking Shelf Storage Planner" },
+        url: "https://stacking-shelf.bmth.dev/",
+      },
     ],
   },
   {
