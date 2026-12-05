@@ -2,7 +2,7 @@ import type { Localized } from "./i18n";
 
 // Labels are `Localized`: a plain string is used as-is in every locale (service
 // names such as X / GitHub / BOOTH), a per-locale record is translated.
-// me: true marks an identity link (X/GitHub/Zenn/Blog). These get rel="me" and
+// me: true marks an identity link (X/GitHub/Zenn/Blog/Slides). These get rel="me" and
 // feed the JSON-LD sameAs array; WORKS/DOUJINSHI links do not.
 export type LinkItem = { readonly label: Localized; readonly url: string; readonly me?: boolean };
 // id names a section for the profile API (src/lib/profile-api.ts), so other
@@ -29,6 +29,7 @@ export const sections: readonly LinkSection[] = [
       { label: "GitHub", url: "https://github.com/bmthd", me: true },
       { label: "Zenn", url: "https://zenn.dev/bmth", me: true },
       { label: "Blog", url: "https://blog.bmth.dev/", me: true },
+      { label: "Slides", url: "https://slides.bmth.dev/", me: true },
     ],
   },
   {
