@@ -29,7 +29,11 @@ export const sections: readonly LinkSection[] = [
       { label: "GitHub", url: "https://github.com/bmthd", me: true },
       { label: "Zenn", url: "https://zenn.dev/bmth", me: true },
       { label: "Blog", url: "https://blog.bmth.dev/", me: true },
-      { label: "Slides", url: "https://slides.bmth.dev/", me: true },
+      {
+        label: { ja: "登壇スライド", en: "Talk Slides" },
+        url: "https://slides.bmth.dev/",
+        me: true,
+      },
     ],
   },
   {
