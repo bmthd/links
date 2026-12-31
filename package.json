@@ -14,11 +14,11 @@
     "prepare": "panda codegen && node scripts/generate-fonts.ts && node scripts/generate-images.ts && vp config --no-agent"
   },
   "dependencies": {
-    "@fontsource/m-plus-rounded-1c": "^5.3.1",
-    "lucide-react": "^1.83.0",
+    "@fontsource/m-plus-rounded-1c": "^6.0.1",
+    "lucide-react": "^1.96.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "waku": "1.0.0-rc.5"
+    "waku": "1.0.0-rc.8"
   },
   "devDependencies": {
     "@pandacss/dev": "^1.12.3",
@@ -29,9 +29,9 @@
     "cf": "1.0.0-beta.26",
     "sharp": "^0.35.6",
     "subset-font": "^2.10.0",
-    "takumi-js": "^2.22.1",
-    "typescript": "^7.0.2",
-    "vite-plus": "^1.8.0",
+    "takumi-js": "^2.24.2",
+    "typescript": "^7.1.2",
+    "vite-plus": "^1.12.0",
     "vitest": "5.1.2",
     "wrangler": "4.158.0"
   }

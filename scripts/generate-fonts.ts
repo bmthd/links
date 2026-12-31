@@ -52,7 +52,7 @@ mkdirSync(outDir, { recursive: true });
 const weights = [400, 700] as const;
 const urls: string[] = [];
 for (const weight of weights) {
-  const source = readFileSync(join(fontDir, `m-plus-rounded-1c-japanese-${weight}-normal.woff`));
+  const source = readFileSync(join(fontDir, `m-plus-rounded-1c-japanese-${weight}-normal.woff2`));
   const woff2 = await subsetFont(source, text, { targetFormat: "woff2" });
   const hash = createHash("sha256").update(woff2).digest("hex").slice(0, 8);
   const name = `m-plus-rounded-1c-${weight}.${hash}.woff2`;
